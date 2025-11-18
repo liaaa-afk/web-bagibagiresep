@@ -1,0 +1,73 @@
+/* ============================================
+   FAVORITE PAGE STYLES
+   CSS khusus untuk halaman Favorite
+   ============================================ */
+
+/* Favorite Page Header */
+.favorite-page-header {
+    padding: 3rem 0 2rem;
+}
+
+.favorite-page-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.favorite-page-header p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* Favorite Search */
+.favorite-search {
+    max-width: 700px;
+    margin: 2rem 0 3rem;
+    position: relative;
+}
+
+.favorite-search input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3.5rem;
+    border: 2px solid var(--border);
+    border-radius: 50px;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.3s;
+}
+
+.favorite-search input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
+}
+
+.favorite-search .search-icon {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 1.25rem;
+}
+
+/* Favorite Grid */
+.favorite-grid {
+    display: block;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .favorite-page-header h1 {
+        font-size: 2rem;
+    }
+}
+
